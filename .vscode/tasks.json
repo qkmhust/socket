@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Current C++ File (C++20)",
+      "type": "shell",
+      "command": "D:/Downloads/MinGW/bin/g++.exe",
+      "args": [
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-O2",
+        "-g3",
+        "${file}",
+        "-I",
+        "${workspaceFolder}/include",
+        "-lws2_32",
+        "-o",
+        "${fileDirname}/output/${fileBasenameNoExtension}.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    }
+  ]
+}

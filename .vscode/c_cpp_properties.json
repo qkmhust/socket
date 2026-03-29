@@ -1,0 +1,21 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "Win64-MinGW-C++20",
+      "compilerPath": "D:/Downloads/MinGW/bin/g++.exe",
+      "intelliSenseMode": "windows-gcc-x64",
+      "cppStandard": "c++20",
+      "cStandard": "c17",
+      "includePath": [
+        "${workspaceFolder}/include",
+        "${workspaceFolder}/lessons",
+        "${workspaceFolder}/**"
+      ],
+      "defines": [
+        "_WIN32",
+        "_WINDOWS"
+      ]
+    }
+  ]
+}
